@@ -1,4 +1,4 @@
 Nothing here yet, contact schooltape@pm.me for info.
 
-## Create a local plugin
+## Local plugin
 Guide coming eventually™️
