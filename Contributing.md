@@ -22,21 +22,23 @@ git clone https://github.com/<your_username>/schooltape
 
 In this next section, we'll look into how you can make your own plugins, themes, or snippets and submit a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 
-## Plugins
+### Plugins
 
 Guide coming soon:tm:
 
 
-## Themes
+### Themes
 
 Guide coming soon:tm:
 
 
-## Snippets
+### Snippets
 
 Guide coming soon:tm:
 
 ***
+
+## Pull Request
 
 To merge your changes into this repository you can create a pull request (PR).
 
