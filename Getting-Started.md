@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 
 ### Firefox <kbd>Recommended</kbd>
