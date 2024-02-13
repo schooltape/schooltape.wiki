@@ -17,9 +17,10 @@ git clone https://github.com/<your_username>/schooltape
 
 3. Open it up in your favourite IDE or text editor, done!
 
-### How to submit code
 
-Guide coming soon:tm:
+***
+
+In this next section, we'll look into how you can make your own plugins, themes, or snippets and submit a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 
 ## Plugins
 
@@ -35,6 +36,11 @@ Guide coming soon:tm:
 
 Guide coming soon:tm:
 
+***
+
+To merge your changes into this repository you can create a pull request (PR).
+
+Here is a handy guide on [what a pull request](https://docs.github.com/articles/about-pull-requests) is and [how to make one](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
 ***
 
