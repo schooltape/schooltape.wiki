@@ -34,4 +34,4 @@ Once you have installed Schooltape, you can <kbd>left click</kbd> to bring up th
 
 ## Contributing
 
-Now you know how Schooltape works, please feel free to contribute plugins, themes, snippets, or even to the core code. Any help would be appreciated, and it really isn't that complex. Go to the contributing wiki page for guidelines and how to contribute code.
+Now you know how Schooltape works, please feel free to contribute plugins, themes, snippets, or even to the core code. Any help would be appreciated, and it really isn't that complex. Go to the [contributing wiki page](https://github.com/42Willow/schooltape/wiki/Contributing) for guidelines and how to contribute code.
