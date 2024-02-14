@@ -11,7 +11,7 @@
 2) Unzip the file.
 3) Navigate to `chrome://extensions`
 4) Turn on __Developer Mode__ at the top right.
-5) Click the __Load Unpacked__ button near the top left, select the folder you downloaded and navigate to `/schooltape/extension` and click ok.
+5) Click the __Load Unpacked__ button near the top left, select the folder you downloaded and navigate to `/schooltape/src` and click ok.
 6) Done! Options can be found in the right click context menu, and use left click to toggle.
 
 ### Microsoft Edge
@@ -19,7 +19,7 @@
 2) Unzip the file.
 3) Navigate to `edge://extensions`
 4) Turn on __Developer Mode__ near the bottom left.
-5) Click the __Load Unpacked__ button near the top right, select the folder you downloaded and navigate to `/schooltape/extension` and click ok.
+5) Click the __Load Unpacked__ button near the top right, select the folder you downloaded and navigate to `/schooltape/src` and click ok.
 6) Scroll down until you find a heading that says __From other sources__.
 8) Done! Options can be found in the right click context menu, and use left click to toggle.
 

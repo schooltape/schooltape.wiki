@@ -27,8 +27,8 @@ In this next section, we'll look into how you can make your own plugins, themes,
 ### Plugins
 
 1. [Open an issue](https://github.com/42Willow/schooltape/issues/new/choose) describing your plugin to get your idea approved
-2. Add your plugin to the [`plugins.json`](https://github.com/42Willow/schooltape/blob/main/extension/plugins/plugins.json) file
-3. Create your plugin, a good example is [`timetable-labels`](https://github.com/42Willow/schooltape/blob/main/extension/plugins/timetable-labels/timetable-labels.js)
+2. Add your plugin to the [`plugins.json`](https://github.com/42Willow/schooltape/blob/main/src/plugins/plugins.json) file
+3. Create your plugin, a good example is [`timetable-labels`](https://github.com/42Willow/schooltape/blob/main/src/plugins/timetable-labels/timetable-labels.js)
 4. Submit a PR
 
 ### Themes
@@ -36,16 +36,16 @@ In this next section, we'll look into how you can make your own plugins, themes,
 This project uses [Catppuccin](https://github.com/catppuccin/catppuccin)
 
 1. [Open an issue](https://github.com/42Willow/schooltape/issues/new/choose) describing your change to the template to get your idea approved
-2. Make your changes to [`catppuccin-template.hbs`](https://github.com/42Willow/schooltape/blob/main/extension/themes/catppuccin-template.hbs)
+2. Make your changes to [`catppuccin-template.hbs`](https://github.com/42Willow/schooltape/blob/main/src/themes/catppuccin-template.hbs)
 (Note: We use https://github.com/catppuccin/toolbox/tree/main/whiskers#readme)
-3. Run [`gen.py`](https://github.com/42Willow/schooltape/blob/main/extension/themes/gen.py)
+3. Run [`gen.py`](https://github.com/42Willow/schooltape/blob/main/src/themes/gen.py)
 (Note: At the time of writing, this script needs to be adapted for MacOS)
 4. Submit a PR
 
 ### Snippets
 
 1. [Open an issue](https://github.com/42Willow/schooltape/issues/new/choose) describing your snippet to get your idea approved
-2. Add your plugin to the [`snippets.json`](https://github.com/42Willow/schooltape/blob/main/extension/snippets/snippets.json) file
+2. Add your plugin to the [`snippets.json`](https://github.com/42Willow/schooltape/blob/main/src/snippets/snippets.json) file
 3. Create your snippet
 4. Submit a PR
 
