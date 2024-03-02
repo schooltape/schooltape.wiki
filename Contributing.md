@@ -44,12 +44,26 @@ This project uses [Catppuccin](https://github.com/catppuccin/catppuccin)
 
 ### Snippets
 
+#### Public Snippets
+
 1. [Open an issue](https://github.com/42Willow/schooltape/issues/new/choose) describing your snippet to get your idea approved
 2. Add your plugin to the [`snippets.json`](https://github.com/42Willow/schooltape/blob/main/src/snippets/snippets.json) file
 3. Create your snippet
 4. Submit a PR
 
-***
+#### Private Snippets
+
+Snippets can also be added manually by the user, allowing users to add them on a per-Schoolbox basis. Create a snippet, following [this format](https://github.com/42Willow/schooltape/blob/main/src/snippets/hidepfp.scss) and then share it with your friends! These snippets are able to be removed by the user after installation.
+
+Make sure to include the `scss` comments
+- Do not use quotation marks
+- Make sure it is spelt correctly
+- Leave a trailing newline character
+```scss
+// Snippet Name: Hide PFP
+// Description: Hide your profile picture across Schoolbox
+
+```
 
 ## Pull Request
 
