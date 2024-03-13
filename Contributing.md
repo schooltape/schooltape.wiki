@@ -60,8 +60,8 @@ Make sure to include the `css` comments
 - Make sure it is spelt correctly
 - Leave a trailing newline character
 ```css
-/* Snippet Name: Hide PFP */
-/* Description: Hide your profile picture across Schoolbox */
+/* name: Hide PFP */
+/* description: Hide your profile picture across Schoolbox */
 
 ```
 
