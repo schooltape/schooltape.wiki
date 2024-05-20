@@ -35,11 +35,9 @@ In this next section, we'll look into how you can make your own plugins, themes,
 
 This project uses [Catppuccin](https://github.com/catppuccin/catppuccin)
 
-1. [Open an issue](https://github.com/42Willow/schooltape/issues/new/choose) describing your change to the template to get your idea approved
-2. Make your changes to [`catppuccin-template.hbs`](https://github.com/42Willow/schooltape/blob/main/src/themes/catppuccin-template.hbs)
-(Note: We use https://github.com/catppuccin/toolbox/tree/main/whiskers#readme)
-3. Run [`gen.py`](https://github.com/42Willow/schooltape/blob/main/src/themes/gen.py)
-(Note: At the time of writing, this script needs to be adapted for MacOS)
+1. [Open an issue](https://github.com/42Willow/schooltape/issues/new/choose) describing your change to the theme to get your idea approved
+2. [Create](https://github.com/42Willow/schooltape/fork) a fork of the repository
+3. Make your changes to [`catppuccin.css`](https://github.com/42Willow/schooltape/blob/main/src/themes/catppuccin.css)
 4. Submit a PR
 
 ### Snippets
@@ -75,4 +73,5 @@ Here is a handy guide on [what a pull request](https://docs.github.com/articles/
 
 ## Contributing Guidelines
 
+Please follow the styling and contributing guidelines outlined here.
 https://github.com/42Willow/schooltape/blob/main/CONTRIBUTING.md
